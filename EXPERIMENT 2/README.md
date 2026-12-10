@@ -45,12 +45,21 @@ The experiment was performed successfully using MATLAB. The input was processed 
 EEG FREQUENCY BAND RESULTS
 
 1	Delta	Power = 457.692809	Relative = 22.07%
+
 2	Theta	Power = 201.964913	Relative = 9.74%
+
 3	Alpha	Power = 1245.939437	Relative = 60.07%
+
 4	Beta	Power = 126.266577	Relative = 6.09%
+
 5	Gamma	Power = 42.213408	Relative = 2.04%
+
 FINAL RESULT/VALUE:
+
 Total calculated band power = 2074.077145
+
 Dominant frequency band = Alpha
+
 Dominant band power = 1245.939437
+
 Dominant relative power = 60.07%
